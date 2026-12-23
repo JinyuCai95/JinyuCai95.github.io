@@ -41,7 +41,7 @@
    *Proceedings of the International Conference on Learning Representations, 2024*. (<span style="color:red">**CCF A**</span>) \| [\[code\]](https://github.com/wownice333/DOHSC-DO2HSC)
 
 **[NeurIPS 2022]**
-**[Perturbation Learning based Anomaly Detection](https://www.ijcai.org/proceedings/2024/0416.pdf)**,<br />
+**[Perturbation Learning based Anomaly Detection](https://proceedings.neurips.cc/paper_files/paper/2022/file/5c261ccdc44fbd32fbb344fa578a1844-Paper-Conference.pdf)**,<br />
    **Jinyu Cai**, Jicong Fan <br />
    *Advances in Neural Information Processing Systems, 2022*. (<span style="color:red">**CCF A**</span>) \| [\[code\]](https://openreview.net/attachment?id=-Xdts90bWZ3&name=supplementary_material)
 
