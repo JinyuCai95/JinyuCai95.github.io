@@ -26,7 +26,7 @@
    *IEEE Transactions on Multimedia, Volume 26, Pages 7567-7580, 2024*. (<span style="color:red">**SCI Q1 CCF A**</span>)
    
 **[NCAA]**
-**[Deep Graph-Level Clustering using Pseudo-Label-Guided Mutual Information Maximization Network](https://doi.org/10.1016/j.eswa.2021.115729)**,<br />
+**[Deep Graph-Level Clustering using Pseudo-Label-Guided Mutual Information Maximization Network](https://link.springer.com/article/10.1007/s00521-024-09575-4)**,<br />
    **Jinyu Cai**, Yi Han, Wenzhong Guo, Jicong Fan  <br />
    *Neural Computing and Applications Volume 36(16), Pages 9551-9566 2024*.
 
