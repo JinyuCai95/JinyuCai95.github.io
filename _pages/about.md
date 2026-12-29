@@ -17,9 +17,12 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span> 
 
-Greetings! I am currently a Postdoc at the Institute of Data Science, [National University of Singapore](https://www.nus.edu.sg/), working with [Prof. See-Kiong Ng](https://scholar.google.com/citations?user=_wsommYAAAAJ). Before that, I received my PhD degree at [Fuzhou University](https://ccds.fzu.edu.cn/), supervised by [Prof. Wenzhong Guo](https://ccds.fzu.edu.cn/info/1202/4993.htm) and [Prof. Shiping Wang](https://ccds.fzu.edu.cn/info/1202/8958.htm). From Oct 2021 to Oct 2022, I am a visiting student in the School of Data Science, Chinese University of Hong Kong (Shenzhen), China, supervised by [Prof. Jicong Fan](https://jicongfan.github.io/). From Jan 2023 to June 2023, I am a visiting student in the Cooperative AI Lab, King's College London, UK, supervised by [Prof. Yali Du](https://yalidu.github.io/). My research interests include anomaly detection, deep clustering, graph neural networks, and generative models <a href='https://scholar.google.com/citations?user=g9TVoA0AAAAJ'><img src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fjinyucai95%2Fjinyucai95.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a>. My studies have led to over 20 scientific publications on top-tier conferences and journals, including IEEE TPAMI/TMM/TSC, ICML, NeurIPS, ICLR, CVPR, AAAI, IJCAI, ACM MM, PR, etc. 
+Greetings! I am a postdoctoral researcher at the Institute of Data Science, [National University of Singapore](https://www.nus.edu.sg/), working with [Prof. See-Kiong Ng](https://scholar.google.com/citations?user=_wsommYAAAAJ). My research centers on **trustworthy AI for complex and evolving environments**. My long-term goal is to develop intelligent systems that can discover underlying structures, recognize the unexpected, and generalize beyond their observed experience. I am particularly interested in the intersection of **generative modeling, graph learning, and robust machine learning**. My current research explores how these approaches can advance anomaly detection and knowledge discovery in relational, temporal, and multimodal data. I have authored or co-authored 30+ papers accepted by top-tier journals and conferences, including IEEE TPAMI, IEEE TMM, IEEE TSC, Pattern Recognition, ICML, NeurIPS, ICLR, KDD, CVPR, AAAI, IJCAI, and <span style="display:inline-block; white-space:nowrap">ACM MM.&nbsp;<a href='https://scholar.google.com/citations?user=g9TVoA0AAAAJ'><img style="vertical-align:middle" alt="Google Scholar citations" src="https://img.shields.io/endpoint?logo=Google%20Scholar&url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2Fjinyucai95%2Fjinyucai95.github.io@google-scholar-stats%2Fgs_data_shieldsio.json&labelColor=f6f6f6&color=9cf&style=flat&label=citations"></a></span> I received my PhD from [Fuzhou University](https://ccds.fzu.edu.cn/) under the supervision of [Prof. Wenzhong Guo](https://ccds.fzu.edu.cn/info/1202/4993.htm). During my PhD, I visited The Chinese University of Hong Kong, Shenzhen, working with [Prof. Jicong Fan](https://jicongfan.github.io/), and King’s College London, working with [Prof. Yali Du](https://yalidu.github.io/).
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Two papers regarding graph-level anomaly detection have been accepted by ICLR'27 (CCF-A)!
+- *2026.12*: &nbsp;🎉🎉 Two papers regarding anomaly detection in graphs and medical images have been accepted by AAAI'27 (CCF-A). Both were selected for **oral presentation**!
+- *2026.11*: &nbsp;🎉🎉 One paper regarding adversarially robust multimodal trajectory classification has been accepted by KDD'27 (CCF-A)!
 - *2026.09*: &nbsp;🎉🎉 One paper has been accepted by NeurIPS'26 (CCF-A)! Many thanks to my collaborators.
 - *2026.09*: I was invited by ICLR'27 to serve as Area Chair.
 - *2026.09*: &nbsp;🎉🎉 One paper has been accepted by TSC (CCF-A)! Congrats to Wei Guan. 
@@ -38,18 +41,18 @@ Greetings! I am currently a Postdoc at the Institute of Data Science, [National 
 - *2024.02*: &nbsp;🎉🎉 One paper has been accepted by TMM (SCI Q1)! Many thanks to my collaborators.
 
 # 💼 Work Experience
-- *2023.08 - Now*, Postdoc, Institute of Data Science, National University of Singapore, Singapore.
+- *2023.08 - Present*, Postdoctoral Researcher, Institute of Data Science, National University of Singapore, Singapore.
 
-# 🎓 Educations
+# 🎓 Education
 - *2018.09 - 2023.06*, Ph.D., College of Computer and Data Science, Fuzhou University, China.
 - *2023.01 - 2023.06*, Visiting Ph.D. Student, Cooperative AI Lab, King's College London, UK.
-- *2021.10 - 2022.10*, Visiting Ph.D. Student, School of Data Science, Chinese University of HongKong (Shenzhen), China.
+- *2021.10 - 2022.10*, Visiting Ph.D. Student, School of Data Science, The Chinese University of Hong Kong, Shenzhen, China.
 - *2014.09 - 2018.06*, B.E., College of Mathematics and Computer Science, Fuzhou University, China.
 
 # 📝 Academic Service
-- **Area Chairs**
+- **Area Chair**
   - ICLR 2027
-- **Reviewers**
+- **Journal Reviewer**
   - IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI)
   - IEEE Transactions on Image Processing (IEEE TIP)
   - IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE)
@@ -59,7 +62,7 @@ Greetings! I am currently a Postdoc at the Institute of Data Science, [National 
   - IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT)
   - Pattern Recognition (PR)
   - Engineering Applications of Artificial Intelligence (EAAI)
-- **PC Members**
+- **Program Committee Member**
   - NeurIPS 2023/2024/2025/2026
   - ICML 2024/2025/2026
   - ICLR 2024/2025/2026
@@ -76,6 +79,10 @@ Greetings! I am currently a Postdoc at the Institute of Data Science, [National 
 <sup>†</sup> indicates co-first author; * indicates corresponding author. <a href="https://scholar.google.com/citations?user=g9TVoA0AAAAJ" target="_blank">Full List</a>
 </p>
 
+<div style="display:flex; flex-wrap:wrap; gap:0.2em 1.3em; margin-bottom:1em;"><a href="#anomaly-detection">Anomaly Detection</a>
+<a href="#clustering">Clustering &amp; Representation Learning</a>
+<a href="#robust-learning">Robust Learning &amp; Predictive Modeling</a></div>
+
 {% include_relative publication/AnomalyDetection.md %}
 
 {% include_relative publication/DeepClustering.md %}
@@ -83,13 +90,13 @@ Greetings! I am currently a Postdoc at the Institute of Data Science, [National 
 {% include_relative publication/others.md %}
 
 # 📎 Links
-- [FZUThesis](https://github.com/chenzl23/FZUThesis): Latex Template for FZU Thesis.
+- [FZUThesis](https://github.com/chenzl23/FZUThesis): LaTeX template for Fuzhou University theses.
 - [CCF Recommendation List](https://ccf.atom.im/)
 - [CCF Recommendation Conference Deadlines](https://ccfddl.github.io/)
 - [Fabulous](https://github.com/Creator-SN/Fabulous): an integrated management system for papers and literature, developed by Aleversn.
-- [Matrix Calculus](https://www.matrixcalculus.org/?tdsourcetag=s_pctim_aiomsg)
-- [Latex Table Convert](https://tableconvert.com/)
-- [Latex Table Generator](https://www.tablesgenerator.com/)
-- [Excel2latex](https://ctan.org/pkg/excel2latex?lang=en): a package for transforming excel tables into latex codes.
+- [Matrix Calculus](https://www.matrixcalculus.org/)
+- [TableConvert](https://tableconvert.com/)
+- [LaTeX Table Generator](https://www.tablesgenerator.com/)
+- [Excel2LaTeX](https://ctan.org/pkg/excel2latex?lang=en): a package for converting Excel tables to LaTeX.
 
 <script type='text/javascript' id='clustrmaps' src='//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=250&t=tt&d=rlVnmh50IOmOPOW6tIm2OnOeG7JG5s5-zdf0AOD1z7M&co=2d78ad&ct=ffffff&cmo=3acc3a&cmn=ff5353'></script>
