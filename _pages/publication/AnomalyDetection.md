@@ -52,7 +52,7 @@
    *Proceedings of the International Conference on Machine Learning, Pages 6387-6408, 2025*. (<span class="venue-rank">**CCF A**</span>)
 
 **[ACM MM 2024]**
-**[Towards Effective Federated Graph Anomaly Detection via Self-Boosted Knowledge Distillation](https://arxiv.org/pdf/2402.12761)**,<br />
+**[Towards Effective Federated Graph Anomaly Detection via Self-Boosted Knowledge Distillation](https://dl.acm.org/doi/pdf/10.1145/3664647.3681415)**,<br />
    **Jinyu Cai**, Yunhe Zhang, Zhoumin Lu, Wenzhong Guo, See-Kiong Ng <br />
    *Proceedings of the 32nd ACM International Conference on Multimedia, Pages 5537-5546, 2024*. (<span class="venue-rank">**CCF A**</span>) \| [\[code\]](https://github.com/wownice333/FGAD)
 
