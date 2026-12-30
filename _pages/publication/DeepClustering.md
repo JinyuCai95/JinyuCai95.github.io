@@ -7,7 +7,7 @@
    *Pattern Recognition, Volume 172, 112382, 2026*. (<span class="venue-rank">**SCI Q1 CCF B**</span>)
 
 **[NeurIPS 2025]**
-**[Where Graph Meets Heterogeneity: Multi-View Collaborative Graph Experts](https://proceedings.neurips.cc/paper_files/paper/2025/hash/7315c16422558ae81d65a812723d2cec-Abstract-Conference.html)**,<br />
+**[Where Graph Meets Heterogeneity: Multi-View Collaborative Graph Experts](https://proceedings.neurips.cc/paper_files/paper/2025/file/7315c16422558ae81d65a812723d2cec-Paper-Conference.pdf)**,<br />
    Zhihao Wu<sup>†</sup>, **Jinyu Cai<sup>†</sup>**, Yunhe Zhang, Jielong Lu, Zhaoliang Chen, Shuman Zhuang, Haishuai Wang <br />
    *Advances in Neural Information Processing Systems, 2025*. (<span class="venue-rank">**CCF A**</span>)
 
