@@ -61,7 +61,7 @@
    **Jinyu Cai**, Yunhe Zhang, Jicong Fan, See-Kiong Ng <br />
    *Proceedings of the 33rd International Joint Conference on Artificial Intelligence, Pages 3760-3769, 2024*. (<span class="venue-rank">**CCF A**</span>) \| [\[code\]](https://github.com/wownice333/LG-FGAD)
 
-**[ICLR 2024]**
+**[ICLR 2024 Spotlight]**
 **[Deep Orthogonal Hypersphere Compression for Anomaly Detection](https://proceedings.iclr.cc/paper_files/paper/2024/hash/4e81308aa2eb8e2e4eccf122d4827af7-Abstract-Conference.html)**,<br />
    Yunhe Zhang, Yan Sun, **Jinyu Cai**, Jicong Fan <br />
    *Proceedings of the International Conference on Learning Representations, 2024*. (<span class="venue-rank">**CCF A**</span>) \| [\[code\]](https://proceedings.iclr.cc/paper_files/paper/2024/file/4e81308aa2eb8e2e4eccf122d4827af7-Supplementary-Conference.zip)

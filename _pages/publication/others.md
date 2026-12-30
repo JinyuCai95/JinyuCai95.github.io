@@ -19,4 +19,4 @@
 **[INS]**
 **[Label Correction using Contrastive Prototypical Classifier for Noisy Label Learning](https://doi.org/10.1016/j.ins.2023.119647)**,<br />
    Chaoyang Xu, Renjie Lin, **Jinyu Cai**, Shiping Wang <br />
-   *Information Sciences, Volume 649, 119647, 2023*. (<span class="venue-rank">**CCF C**</span>)
+   *Information Sciences, Volume 649, 119647, 2023*. (<span class="venue-rank">**CCF B**</span>)

@@ -48,7 +48,7 @@
 
 **[ESWA]**
 **[Unsupervised Embedded Feature Learning for Deep Clustering with Stacked Sparse Auto-Encoder](https://doi.org/10.1016/j.eswa.2021.115729)**,<br />
-   **Jinyu Cai**, Shiping Wang, Chaoyang Xu, Wenzhong Guo <br />
+   **Jinyu Cai**, Shiping Wang, Wenzhong Guo <br />
    *Expert Systems with Applications, Volume 186, 115729, 2021*. (<span class="venue-rank">**SCI Q1**</span>)
 
 **[IEEE TNSE]**
