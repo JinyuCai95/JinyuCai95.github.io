@@ -1,128 +1,61 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+# Public profile and external services
+title: "Jinyu Cai - Homepage"
+description: "Jinyu Cai's Academic Personal Homepage"
+repository: jinyucai95/jinyucai95.github.io
+url: "https://jinyucai95.github.io"
+baseurl: ""
+google_analytics_id: G-NWMJPWMRVK
 
-# Site Settings
-title                    : "Jinyu Cai - Homepage"
-description              : 
-repository               : "jinyucai95/jinyucai95.github.io"
-google_scholar_stats_use_cdn : true
-
-# google analytics
-google_analytics_id      :  G-NWMJPWMRVK # get google_analytics_id from https://analytics.google.com/analytics/
-
-# the emoji used as the favicon (alternatively, provide image name in /assets/img/)
-icon: 🍺 
-
-# SEO Related
-google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
-bing_site_verification   :  # get bing_site_verification from https://www.bing.com/webmasters/about
-baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.baidu.com/login/index?u=/site/index
-
-# Site Author
 author:
-  name             : "Jinyu Cai (蔡锦煜)"
-  avatar           : "images/JinyuCai.jpg"
-  bio              : "National University of Singapore"
-  location         : "Singapore"
-  employer         :
-  pubmed           : 
-  googlescholar    : "https://scholar.google.com/citations?user=g9TVoA0AAAAJ"
-  email            : "jinyucai1995@gmail.com"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : jinyucai95 # e.g., "github username"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         : # e.g., "linkedin username"
-  dblp             : https://dblp.org/pid/223/9427.html # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : https://orcid.org/0000-0003-2241-2754   # e.g., "https://orcid.org/xxxx"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            :
-  tumblr           :
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
+  name: "Jinyu Cai (蔡锦煜)"
+  avatar: images/JinyuCai.jpg
+  bio: National University of Singapore
+  location: Singapore
+  links:
+    email:
+      label: Email
+      url: "mailto:jinyucai1995@gmail.com"
+      icon: fas fa-fw fa-envelope
+    dblp:
+      label: DBLP
+      url: https://dblp.org/pid/223/9427.html
+      icon: ai ai-dblp ai-fw
+    github:
+      label: GitHub
+      url: https://github.com/jinyucai95
+      icon: fab fa-fw fa-github
+    scholar:
+      label: Google Scholar
+      url: https://scholar.google.com/citations?user=g9TVoA0AAAAJ
+      icon: fas fa-fw fa-graduation-cap
+    orcid:
+      label: ORCID
+      url: https://orcid.org/0000-0003-2241-2754
+      icon: ai ai-orcid-square ai-fw
 
-
-# Reading Files
+# Published pages and build inputs
 include:
-  - .htaccess
   - _pages
-  - files
 exclude:
-  - docs
-  - google_scholar_crawler
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
   - .bundle
-  - .jekyll-assets-cache
-  - .sass-cache
   - .github
-  - CHANGELOG
-  - Capfile
+  - .sass-cache
   - Gemfile
-  - Gruntfile.js
+  - Gemfile.lock
   - LICENSE
-  - README
-  - Rakefile
+  - README.md
   - assets/js/_main.js
   - assets/js/plugins
   - assets/js/vendor
-  - config
-  - gulpfile.js
-  - log
+  - docs
+  - google_scholar_crawler
   - node_modules
-  - package.json
+  - run_server.sh
+  - scripts
   - tmp
   - vendor
-keep_files:
-  - .git
-  - .svn
-encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
-
-# Conversion
-markdown: kramdown
-highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-incremental: false
-
-
-# Markdown Processing
-kramdown:
-  input: GFM
-  hard_wrap: false
-  auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..6
-  smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
-
-# Defaults
 defaults:
-  # _pages
   - scope:
       path: ""
       type: pages
@@ -130,19 +63,20 @@ defaults:
       layout: default
       author_profile: true
 
+permalink: /:categories/:title/
+timezone: Asia/Shanghai
+markdown: kramdown
+highlighter: rouge
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  entity_output: as_char
 
-# Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
 
-
-# Outputting
-permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
-
-
-# Plugins
 plugins:
   - jekyll-paginate
   - jekyll-sitemap
@@ -156,11 +90,3 @@ whitelist:
   - jekyll-gist
   - jekyll-feed
   - jemoji
-
-
-# HTML Compression
-# - http://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development

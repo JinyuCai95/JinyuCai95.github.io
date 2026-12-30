@@ -1,0 +1,43 @@
+// Keep heading targets clear of the fixed navigation bar.
+$scroll-offset: 2em;
+
+h1::before,
+.anchor::before {
+  content: "";
+  display: block;
+  position: relative;
+  width: 0;
+  height: $scroll-offset;
+  margin-top: -$scroll-offset;
+}
+
+.author__name { word-break: keep-all; }
+
+.author__urls .profile-description {
+  white-space: normal;
+  margin-bottom: 1em;
+}
+
+.citation-group {
+  display: inline-block;
+  white-space: nowrap;
+
+  img { vertical-align: middle; }
+}
+
+.page__content .publication-legend {
+  font-size: .9em;
+  color: #666;
+  margin: -10px 0 5px;
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .2em 1.3em;
+  margin-bottom: 1em;
+}
+
+.venue-rank { color: red; }
+
+.navicon { display: block; }

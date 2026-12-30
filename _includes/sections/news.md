@@ -1,0 +1,21 @@
+# 🔥 News
+
+- *2026.12*: &nbsp;🎉🎉 Two papers regarding graph-level anomaly detection have been accepted by ICLR'27 (CCF-A)!
+- *2026.12*: &nbsp;🎉🎉 Two papers regarding anomaly detection in graphs and medical images have been accepted by AAAI'27 (CCF-A). Both were selected for **oral presentation**!
+- *2026.11*: &nbsp;🎉🎉 One paper regarding adversarially robust multimodal trajectory classification has been accepted by KDD'27 (CCF-A)!
+- *2026.09*: &nbsp;🎉🎉 One paper has been accepted by NeurIPS'26 (CCF-A)! Many thanks to my collaborators.
+- *2026.09*: I was invited by ICLR'27 to serve as Area Chair.
+- *2026.09*: &nbsp;🎉🎉 One paper has been accepted by TSC (CCF-A)! Congrats to Wei Guan.
+- *2026.08*: &nbsp;🎉🎉 One paper regarding geospatial bioacoustic modeling has been accepted by ACM SIGSPATIAL'26! Congrats to Rhett.
+- *2026.01*: &nbsp;🎉🎉 One paper has been accepted by ICLR'26 (CCF-A)! Congrats to Yunhe.
+- *2026.01*: &nbsp;🎉🎉 One paper has been accepted by WWW'26 (CCF-A)! Congrats to Wei Guan.
+- *2025.12*: &nbsp;🎉🎉 One paper regarding the exploration of MoE in graph anomaly detection has been accepted by TPAMI (CCF-A)! Many thanks to Yunhe and all the collaborators.
+- *2025.11*: &nbsp;🎉🎉 One paper has been accepted by AAAI'26 (CCF-A)! Congrats to Zhihao Wu.
+- *2025.09*: &nbsp;🎉🎉 Two papers have been accepted by NeurIPS'25 (CCF-A)! One of them has been selected as a **Spotlight** paper. Congratulations to Zhihao Wu, Yuan Xie, and all the collaborators.
+- *2025.08*: &nbsp;🎉🎉 One paper has been accepted by Pattern Recognition (SCI Q1, CCF-B)! Many thanks to my collaborators.
+- *2025.05*: &nbsp;🎉🎉 Two papers have been accepted by ICML'25 (CCF-A)! One of them has been selected as a **Spotlight** paper (**top 2.6%** of all submissions). Many thanks to Yunhe and all the collaborators.
+- *2025.01*: &nbsp;🎉🎉 I am honored to receive the **Best Research Staff Award** from the Institute of Data Science (IDS), NUS.
+- *2024.12*: &nbsp;🎉🎉 One paper has been accepted by AAAI'25 (CCF-A) as an **Oral** paper! Congrats to Yunhe.
+- *2024.07*: &nbsp;🎉🎉 One paper regarding federated graph anomaly detection has been accepted by ACM MM'24 (CCF-A)! Many thanks to Yunhe and all the collaborators.
+- *2024.04*: &nbsp;🎉🎉 Three papers have been accepted by IJCAI'24 (CCF-A)! Many thanks to my collaborators.
+- *2024.02*: &nbsp;🎉🎉 One paper has been accepted by TMM (SCI Q1)! Many thanks to my collaborators.

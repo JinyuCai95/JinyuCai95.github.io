@@ -1,43 +1,45 @@
-from scholarly import scholarly, ProxyGenerator
-import jsonpickle
+"""Write the two citation files consumed by the Scholar workflow."""
+
 import json
-from datetime import datetime
 import os
 import time
+from datetime import datetime
+from pathlib import Path
 
-max_attempts = 100
-wait_seconds = 600  # 10 minutes
+from scholarly import ProxyGenerator, scholarly
 
-for attempt in range(1, max_attempts + 1):
-    try:
-        print(f"Attempt {attempt}:")
-        # Setup proxy
-        pg = ProxyGenerator()
-        pg.FreeProxies()  # Use free rotating proxies
-        scholarly.use_proxy(pg)
-        
-        author: dict = scholarly.search_author_id(os.environ['GOOGLE_SCHOLAR_ID'])
-        scholarly.fill(author, sections=['basics', 'indices', 'counts', 'publications'])
-        print(f"Attempt {attempt} success")
-        break  # Exit loop on first success
-    except Exception as e:
-        print(f"Attempt {attempt} failed with error: {e}")
-        time.sleep(wait_seconds)
-else:
-    print("All 100 attempts failed.")
 
-name = author['name']
-author['updated'] = str(datetime.now())
-author['publications'] = {v['author_pub_id']:v for v in author['publications']}
-print(json.dumps(author, indent=2))
-os.makedirs('results', exist_ok=True)
-with open(f'results/gs_data.json', 'w') as outfile:
-    json.dump(author, outfile, ensure_ascii=False)
+def fetch_author(scholar_id, attempts=100, delay=600):
+    """Retry temporary failures without publishing an incomplete profile."""
+    for attempt in range(1, attempts + 1):
+        try:
+            proxy = ProxyGenerator()
+            proxy.FreeProxies()
+            scholarly.use_proxy(proxy)
+            author = scholarly.search_author_id(scholar_id)
+            scholarly.fill(author, sections=["basics", "indices", "counts", "publications"])
+            if "publications" not in author or author.get("citedby") is None:
+                raise ValueError("Incomplete Scholar profile")
+            return author
+        except Exception as error:
+            print(f"Attempt {attempt}/{attempts} failed: {type(error).__name__}", flush=True)
+            if attempt == attempts:
+                raise
+            time.sleep(delay)
 
-shieldio_data = {
-  "schemaVersion": 1,
-  "label": "citations",
-  "message": f"{author['citedby']}",
-}
-with open(f'results/gs_data_shieldsio.json', 'w') as outfile:
-    json.dump(shieldio_data, outfile, ensure_ascii=False)
+
+def write_results(author, directory):
+    """Keep the existing JSON schema for both the full profile and the badge."""
+    profile = dict(author)
+    profile["updated"] = str(datetime.now())
+    profile["publications"] = {p["author_pub_id"]: p for p in author["publications"]}
+    badge = {"schemaVersion": 1, "label": "citations", "message": str(author["citedby"])}
+
+    directory.mkdir(parents=True, exist_ok=True)
+    for filename, data in [("gs_data.json", profile), ("gs_data_shieldsio.json", badge)]:
+        (directory / filename).write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+
+
+if __name__ == "__main__":
+    profile = fetch_author(os.environ["GOOGLE_SCHOLAR_ID"])
+    write_results(profile, Path(__file__).parent / "results")

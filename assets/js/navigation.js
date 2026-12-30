@@ -1,5 +1,3 @@
-<script src="assets/js/main.min.js"></script>
-<script>
 (function () {
   const menu = document.querySelector('#site-nav .hidden-links');
   const button = document.querySelector('#site-nav button');
@@ -33,7 +31,3 @@
     }
   });
 })();
-</script>
-
-{% include analytics.html %}
-{% include fetch_google_scholar_stats.html %}

@@ -1,0 +1,25 @@
+# 📝 Academic Service
+
+- **Area Chair**
+  - ICLR 2027
+- **Journal Reviewer**
+  - IEEE Transactions on Pattern Analysis and Machine Intelligence (IEEE TPAMI)
+  - IEEE Transactions on Image Processing (IEEE TIP)
+  - IEEE Transactions on Knowledge and Data Engineering (IEEE TKDE)
+  - IEEE Transactions on Services Computing (IEEE TSC)
+  - IEEE Transactions on Neural Networks and Learning Systems (IEEE TNNLS)
+  - IEEE Transactions on Multimedia (IEEE TMM)
+  - IEEE Transactions on Circuits and Systems for Video Technology (IEEE TCSVT)
+  - Pattern Recognition (PR)
+  - Engineering Applications of Artificial Intelligence (EAAI)
+- **Program Committee Member**
+  - NeurIPS 2023/2024/2025/2026
+  - ICML 2024/2025/2026
+  - ICLR 2024/2025/2026
+  - CVPR 2023/2024/2025/2026
+  - ICCV 2023/2025
+  - ECCV 2024/2026
+  - KDD 2024/2025/2026/2027
+  - IJCAI 2024/2025/2026
+  - AAAI 2025/2026/2027
+  - ACM MM 2024/2025/2026
